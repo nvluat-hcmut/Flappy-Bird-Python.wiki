@@ -1,0 +1,1 @@
+If you have a problem with module pygame, you can search the solutions on https://stackoverflow.com/questions/18317521/importerror-no-module-named-pygame
